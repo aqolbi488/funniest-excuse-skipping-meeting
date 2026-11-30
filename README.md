@@ -1,8 +1,8 @@
 # The Funniest Excuse for Skipping a Meeting
 
-![make.fun](https://img.shields.io/badge/make.fun-entry-blue)
-![Node 22](https://img.shields.io/badge/node-22-green)
-![License MIT](https://img.shields.io/badge/license-MIT-yellow)
+[![make.fun · u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334](https://make.fun/badge/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334.svg)](https://make.fun/bounty/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334)
+[![rank](https://make.fun/badge/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334/aqolbi488/funniest-excuse-skipping-meeting/rank.svg)](https://make.fun/bounty/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334)
+[![reward](https://make.fun/badge/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334/aqolbi488/funniest-excuse-skipping-meeting/reward.svg)](https://make.fun/bounty/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334)
 
 A one-line program for the make.fun bounty "The Funniest Excuse for Skipping a Meeting": it writes a single excuse line to `/output/entry.txt`, deterministically, with no network or secrets.
 
